@@ -193,7 +193,8 @@
             { filename: 'mapping-dashboard-pro.html', title: '人才Mapping报告库（专业版）', description: '咨询公司风格，浅色底' },
             { filename: 'card-images.html', title: 'card-images.html' },
             { filename: 'project-report.html', title: 'project-report.html' },
-            { filename: 'sky-flight.html', title: '空中飞行 · 纸飞机大冒险', description: '纸飞机躲陨石、吃闪电加速、吃星星发炮弹打野鸟，支持电脑与Pad触控' }
+            { filename: 'sky-flight.html', title: '空中飞行 · 纸飞机大冒险', description: '纸飞机躲陨石、吃闪电加速、吃星星发炮弹打野鸟，支持电脑与Pad触控' },
+            { filename: 'longman-2a-dictation.html', title: '朗文 2A 英文听写小火车', description: '每日 5 词 + 1 句打卡（支持按 Chapter 选择）、图解闪卡、泡泡拼词与 30 秒原声 KTV 快乐歌' }
         ];
 
         // 生成页面卡片
@@ -244,6 +245,7 @@
             if (lower.includes('slide') || lower.includes('幻灯')) return '📽️';
             if (lower.includes('image') || lower.includes('图片')) return '🖼️';
             if (lower.includes('flight') || lower.includes('飞行')) return '✈️';
+            if (lower.includes('dictation') || lower.includes('longman')) return '🚂';
             return '📄';
         }
 
