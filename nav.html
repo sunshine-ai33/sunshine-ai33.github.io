@@ -192,7 +192,8 @@
             { filename: 'mapping-dashboard.html', title: '人才Mapping报告库', description: '33家公司的人才Mapping报告（深色版）' },
             { filename: 'mapping-dashboard-pro.html', title: '人才Mapping报告库（专业版）', description: '咨询公司风格，浅色底' },
             { filename: 'card-images.html', title: 'card-images.html' },
-            { filename: 'project-report.html', title: 'project-report.html' }
+            { filename: 'project-report.html', title: 'project-report.html' },
+            { filename: 'sky-flight.html', title: '空中飞行 · 纸飞机大冒险', description: '纸飞机躲陨石、吃闪电加速、吃星星发炮弹打野鸟，支持电脑与Pad触控' }
         ];
 
         // 生成页面卡片
@@ -242,6 +243,7 @@
             if (lower.includes('salary') || lower.includes('薪资')) return '💰';
             if (lower.includes('slide') || lower.includes('幻灯')) return '📽️';
             if (lower.includes('image') || lower.includes('图片')) return '🖼️';
+            if (lower.includes('flight') || lower.includes('飞行')) return '✈️';
             return '📄';
         }
 
